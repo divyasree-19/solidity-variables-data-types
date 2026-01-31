@@ -1,9 +1,12 @@
 REMIX DEFAULT WORKSPACE
+link:https://remix.ethereum.org/
+
 
 Remix default workspace is present when:
 i. Remix loads for the very first time 
 ii. A new workspace is created with 'Default' template
 iii. There are no files existing in the File Explorer
+
 
 This workspace contains 3 directories:
 
